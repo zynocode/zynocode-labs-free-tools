@@ -2,6 +2,23 @@
 
 Release notes for [Zynocode Labs](https://labs.zynocode.com). The full history is also at https://labs.zynocode.com/changelog.
 
+## v2.18.0 — 2026-11-27
+
+### Fixes
+
+- The footer LinkedIn link now opens the Zynocode IT Solutions company page
+
+### Security
+
+- New accounts confirm their email before they can sign in with a password, and signing in with Google or Facebook can no longer take over an account someone else created with your email
+- Signing out now ends that session on our side, and changing or resetting your password signs out your other devices
+- Turning two-factor authentication on or off, and setting a first password, now ask you to confirm it is you
+- Stronger password rules everywhere: at least 8 characters, common passwords blocked
+- Names can no longer contain links or code
+- API keys can only be created from an active session and only for workspaces you belong to
+- Webhooks can only point to public HTTPS addresses, and password-reset codes are limited and expire after too many wrong tries
+- Removed unused internal endpoints and made the Markdown to HTML preview safe for pasted content
+
 ## v2.17.2 — 2026-11-04
 
 ### Security
